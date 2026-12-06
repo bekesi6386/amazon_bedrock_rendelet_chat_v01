@@ -77,6 +77,11 @@ if query := st.chat_input("Írd be a kérdésedet..."):
                         "knowledgeBaseConfiguration": {
                             "knowledgeBaseId": KB_ID,
                             "modelArn": MODEL_ARN,
+                            "retrievalConfiguration": {
+                                "vectorSearchConfiguration": {
+                                    "numberOfResults": 10
+                                }
+                            },
                             "generationConfiguration": {
                                 "promptTemplate": {"textPromptTemplate": PROMPT_TEMPLATE}
                             },

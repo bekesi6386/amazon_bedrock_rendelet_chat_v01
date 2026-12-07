@@ -83,7 +83,13 @@ if query := st.chat_input("Írd be a kérdésedet..."):
                                 }
                             },
                             "generationConfiguration": {
-                                "promptTemplate": {"textPromptTemplate": PROMPT_TEMPLATE}
+                                "promptTemplate": {"textPromptTemplate": PROMPT_TEMPLATE},
+                                "inferenceConfig": {
+                                    "textInferenceConfig": {
+                                        "maxTokens": 4096,
+                                        "temperature": 0.2,
+                                    }
+                                },
                             },
                         },
                     },

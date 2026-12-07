@@ -86,7 +86,7 @@ if query := st.chat_input("Írd be a kérdésedet..."):
                                 "promptTemplate": {"textPromptTemplate": PROMPT_TEMPLATE},
                                 "inferenceConfig": {
                                     "textInferenceConfig": {
-                                        "maxTokens": 4096,
+                                        "maxTokens": 2048,
                                         "temperature": 0.2,
                                     }
                                 },
